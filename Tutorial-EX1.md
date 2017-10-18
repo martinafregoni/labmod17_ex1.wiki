@@ -7,7 +7,7 @@ Successivamente ho eseguito gli stessi passaggi per creare la parte centrale del
 
 A questo punto ho creato il beccuccio della caffettiera prolungando gli EDGE del cilindro in corrispondenza dello stesso. Ho poi creato nuovi EDGE per creare la giusta forma e ho smussato gli spigoli con il comando CHAMFER. Per creare il foro, con il comando CUT ho creato la forma desiderata e ho aggiunto VERTICI che poi ho spostato per creare la forma del buco. Con il comando BEVEL ho creato la cavità dello stesso.[https://raw.githubusercontent.com/martinafregoni/labmod17_ex1/master/img/tutorial/Beccuccio.png](Beccuccio)
 
-Per creare la base del coperchio sono partita anche questa volta da un cilindro che ho modellato come detto precedentemente. Ho poi aggiunto e spostato/scalato gli EDGE per creare la giusta forma. Ho smussato gli spigoli con il comando CHAMFER.[https://github.com/martinafregoni/labmod17_ex1/blob/master/img/tutorial/Base%20coperchio.png](Base coperchio ) 
+Per creare la base del coperchio sono partita anche questa volta da un cilindro che ho modellato come detto precedentemente. Ho poi aggiunto e spostato/scalato gli EDGE per creare la giusta forma. Ho smussato gli spigoli con il comando CHAMFER.[https://raw.githubusercontent.com/martinafregoni/labmod17_ex1/master/img/tutorial/Base%20coperchio.png](Base coperchio)
 
 Per creare il pomello sono partita da una sfera, ho eliminato alcuni degli edge inferiori per poterla collegare in modo uniforme alla base del coperchio. Con il comando SCALA l'ho poi scalata solo sull'asse delle Z per poterla schiacciare fino a raggiungere la forma reale. [https://raw.githubusercontent.com/martinafregoni/labmod17_ex1/master/img/tutorial/Pomello.png](Pomello )
 
