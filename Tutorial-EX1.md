@@ -1,0 +1,17 @@
+L'oggetto che ho deciso di modellare è una piccola caffettiera mai utilizzata che è diventata un soprammobile nella mia libreria.
+
+Come prima cosa ho inserito all'interno del programma la foto della caffettiera in modo da poterla modellare con le giuste proporzioni. Sono partita dalla forma di un cilindro, ho selezionato la faccia superiore e l'ho eliminata. A questo punto utilizzando EDIT POLY ho selezionato il bordo superiore e con il comando SCALA ho dato l'inclinazione giusta al mio cilindro facendolo diventare un tronco di cono. Per arrotondare il bordo l'ho selezionato ed ho poi utilizzato il comando CHAMFER. Infine ho ricreato la faccia superiore prolungando gli edge del bordo fino al punto in cui poi sarebbe partito l'altro cilindro che avrebbe collegato la base con la restante parte del modello.[https://raw.githubusercontent.com/martinafregoni/labmod17_ex1/master/img/tutorial/Base.png](Base)
+
+Successivamente ho eseguito gli stessi passaggi per creare la parte centrale del mio modello. Con lo stesso procedimento ho modellato un cilindro in modo che si trasformasse in un tronco di cono che rispecchiasse le dimensioni del mio modello. Come ho fatto nel primo step ho smussato i bordi.[https://raw.githubusercontent.com/martinafregoni/labmod17_ex1/master/img/tutorial/Parte%20centrale.png](Parte centrale) 
+
+A questo punto ho creato il beccuccio della caffettiera prolungando gli EDGE del cilindro in corrispondenza dello stesso. Ho poi creato nuovi EDGE per creare la giusta forma e ho smussato gli spigoli con il comando CHAMFER. Per creare il foro, con il comando CUT ho creato la forma desiderata e ho aggiunto VERTICI che poi ho spostato per creare la forma del buco. Con il comando BEVEL ho creato la cavità dello stesso.[https://raw.githubusercontent.com/martinafregoni/labmod17_ex1/master/img/tutorial/Beccuccio.png](Beccuccio)
+
+Per creare la base del coperchio sono partita anche questa volta da un cilindro che ho modellato come detto precedentemente. Ho poi aggiunto e spostato/scalato gli EDGE per creare la giusta forma. Ho smussato gli spigoli con il comando CHAMFER.[https://github.com/martinafregoni/labmod17_ex1/blob/master/img/tutorial/Base%20coperchio.png](Base coperchio ) 
+
+Per creare il pomello sono partita da una sfera, ho eliminato alcuni degli edge inferiori per poterla collegare in modo uniforme alla base del coperchio. Con il comando SCALA l'ho poi scalata solo sull'asse delle Z per poterla schiacciare fino a raggiungere la forma reale. [https://raw.githubusercontent.com/martinafregoni/labmod17_ex1/master/img/tutorial/Pomello.png](Pomello )
+
+Infine ho modellato il manico della caffettiera sempre partendo da un cilindro. Seguendo la foto che avevo sullo sfondo ho inclinato e scalato il mio cilindro in modo che fosse il più possibile simile a quello reale. A questo punto ho prolungato gli edge del bordo del cilindro in varie direzioni per creare la curvatura del manico. A quel punto avevo due cilindri (uno obliquo e uno orizzontale) e la curvatura composta da più cilindri direzionati e scalati in modi diversi. Con il comando CHAMFER ho arrotondato e smussato i vari EDGE, dei cilindri, dando al manico una forma più arrotondata.[https://raw.githubusercontent.com/martinafregoni/labmod17_ex1/master/img/tutorial/Manico.png](Manico) 
+
+Ho aggiunto poi la valvola della caffettiera sempre partendo da un cilindro e riducendo il numero dei lati a 6.
+
+Unendo tutte queste parti si ottiene infine l'oggetto completo.
